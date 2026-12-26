@@ -24,7 +24,7 @@ currently:
   - Building an airport website — live flight boards, directories, technical SEO, in-house CMS
   - Migrating production React codebases from JavaScript to TypeScript
   - Working on a stockholder management system (React 19, shadcn/ui, RHF + Zod, Zustand)
-  - Looking after a family of websites for a large conglomerate
+  - Looking after six San Miguel group websites
   - Producing HTML email / EDM campaigns for aviation, telco, and hospitality clients
   - Running two side projects in production — ourevents.fyi and fishkeeping.fyi
   - Learning the Laravel + API Platform backend stack
@@ -67,7 +67,7 @@ Jul 2022 ─── MYCURE ─────────── Sep 2025     Feb 202
 
 - ✈️ **[NAIA](https://newnaia.com.ph/)** — flight boards, directory pages, technical SEO, and a JavaScript → TypeScript migration
 - 📈 **Stockholder Management System** — form-heavy modules, server-paginated tables, and PDF reports
-- 🏢 **One conglomerate, several websites** — corporate, environment, infrastructure, property, and insurance ([details](#one-conglomerate-several-websites))
+- 🏢 **[San Miguel websites](#-san-miguel-websites)** — corporate, river cleanup, infrastructure, aerocity, brewery, and insurance
 - 🧱 **A brand-new corporate site** — from design tokens to components to full pages *(client under wraps)*
 
 #### On my own time
@@ -241,6 +241,21 @@ Jul 2022 ─── MYCURE ─────────── Sep 2025     Feb 202
 
 ---
 
+### 🏢 San Miguel Websites
+
+Front-end work across the San Miguel group.
+
+| Site | What I do |
+| --- | --- |
+| [San Miguel Corporation](https://www.sanmiguel.com.ph/) | Mobile Core Web Vitals fixes, news publishing, and content updates |
+| [Better Rivers PH](https://betterrivers.com.ph/) | JavaScript → TypeScript migration, technical SEO, and usability fixes to the river progress tracker *(React, Vite)* |
+| [SMC Infrastructure](https://smcinfrastructure.com.ph/) | Front-end work on CMS-driven pages *(React, Vite)* |
+| [San Miguel Aerocity](https://sanmiguel.aerocity.com.ph/) | Standardized tabs and accordions, sticky header, gallery and search fixes *(Laravel, React, TypeScript)* |
+| [San Miguel Brewery](https://www.sanmiguelbrewery.com.ph/) | Responsive navigation updates *(Laravel, Blade)* |
+| [Petrogen Insurance](https://petrogen.com.ph/) | Static site upkeep |
+
+---
+
 ### 🤫 Names Withheld, Hints Included
 
 Client work I can describe but not name.
@@ -252,16 +267,6 @@ Client work I can describe but not name.
 | A hospitality brand | Monthly newsletter emails |
 | A live entertainment venue | Laravel + React site with a performer lineup that changes monthly |
 | Our own team | Drag-and-drop email builder that outputs Outlook-safe HTML *(Laravel, Inertia.js, React)* |
-
-#### One Conglomerate, Several Websites
-
-| Site | What I do |
-| --- | --- |
-| Main corporate site | Mobile Core Web Vitals fixes, news publishing, and content updates |
-| Environmental program | JavaScript → TypeScript migration, technical SEO, and usability fixes to a map-based progress tracker *(React, Vite)* |
-| Infrastructure | Auditing how CMS content reaches the front end, so styling lives in code *(React, Vite)* |
-| Property development | Standardized tabs and accordions, sticky header, gallery and search fixes *(Laravel, React, TypeScript)* |
-| Insurance | Static site upkeep, and moving it into Git |
 
 ---
 
