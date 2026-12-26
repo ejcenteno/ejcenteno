@@ -17,6 +17,7 @@
 ```yaml
 name: Efren James Centeno
 role: Front-End Developer @ C3 Interactive Manila
+experience: 4 years
 location: Cabuyao, Laguna, Philippines
 education: Associate in Computer Technology - Bulacan State University
 
@@ -35,8 +36,10 @@ previously:
   - Provided end-user training & support, reducing reported issues by 60%
 
 off_the_clock:
-  - 26,000+ km on the bike, longest ride 285 km
-  - 37 mountains and counting
+  - 28,000+ km and 4,800+ activities on Strava, all sports combined
+  - 26,000+ km of that on the bike, longest ride 285 km
+  - 115,000+ m climbed, about 13 Everests
+  - 37 mountains hiked and counting
   - Two planted aquariums
 
 fun_fact: >
